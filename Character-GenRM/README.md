@@ -2,9 +2,12 @@
 
 The official repository for "P-GenRM: Personalized Generative Reward Model with Test-time User-based Scaling".
 
+[Paper (arXiv)](https://arxiv.org/abs/2602.12116) | [OpenReview](https://openreview.net/forum?id=hXNApWLBZG) | [Hugging Face Models](https://huggingface.co/Tongyi-ConvAI/P-GenRM-8B-PRISM)
+
 ## :tada:News
-- [2026.01.26] Our paper is accepted by ICLR 2026!
+- [2026.02.12] Full paper is available on [arXiv](https://arxiv.org/abs/2602.12116).
 - [2026.02.06] Our paper is selected for an oral presentation at ICLR 2026!
+- [2026.01.26] Our paper is accepted by ICLR 2026!
 
 ## Introduction
 Consider an AI assistant interacting with two users: one who appreciates witty humor and another who prefers concise professionalism. How can the model adapt its responses to such diverse preferences? Traditional RLHF relies on a single reward model, resulting in uniform behavior. Existing approaches to personalized alignment often reduce diverse individual preferences to fixed rules, failing to capture contextual variations (e.g., preferring brevity while driving but richness in casual conversations). They also show limited generalization to new users lacking historical data.
@@ -130,5 +133,21 @@ We extend our gratitude to the authors and contributors of these projects.
 - [vLLM](https://github.com/vllm-project/vllm)
 - [PRISM](https://huggingface.co/datasets/HannahRoseKirk/prism-alignment)
 - [SynthesizeMe](https://github.com/SALT-NLP/SynthesizeMe)
+
+## Citation
+
+If you find this work helpful, please cite:
+
+```bibtex
+@inproceedings{zhang2026pgenrm,
+  title={P-GenRM: Personalized Generative Reward Model with Test-time User-based Scaling},
+  author={Zhang, Pinyi and Lin, Ting-En and Wu, Yuchuan and Chen, Jingyang and Wang, Zongqi and Yang, Hua and Xu, Ze and Huang, Fei and Zhang, Kai and Li, Yongbin},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2026},
+  note={Oral Presentation (Top 1\%)},
+  url={https://arxiv.org/abs/2602.12116}
+}
+```
+
 
 
